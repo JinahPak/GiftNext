@@ -1,0 +1,977 @@
+{
+  "meta": {
+    "service": "GiftNext",
+    "market": "Canada",
+    "currency": "CAD",
+    "price_includes_tax": false,
+    "price_checked_on": "2026-12-05",
+    "count": 30,
+    "affiliate_links": false,
+    "notes": [
+      "Prices are the amount shown on the retailer product page on price_checked_on, before GST, HST, or PST.",
+      "Each product_url is that product's page, not a search page.",
+      "Descriptions were written for GiftNext. Product names are the retailer titles.",
+      "These links do not include an Amazon Associates or other affiliate code.",
+      "Retailers are national chains with stores in Canada: Indigo, IKEA, and Best Buy.",
+      "Confirm the price on the product page before buying. Sale prices can change."
+    ]
+  },
+  "products": [
+    {
+      "id": "indigo-atomic-habits",
+      "name": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+      "variant": "Hardcover",
+      "description": "A clear hardcover about building habits a little at a time. A solid graduation or birthday gift for an adult who likes books and practical ideas.",
+      "price_cad": 27.0,
+      "retailer": "Indigo",
+      "sku": "9780735211292",
+      "product_url": "https://www.indigo.ca/products/atomic-habits",
+      "occasions": [
+        "graduation",
+        "birthday",
+        "christmas"
+      ],
+      "relationships": [
+        "friend",
+        "coworker",
+        "partner"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "books"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_c68cad7f-4717-45b5-bc69-024722fbd87b.jpg?v=1763631730"
+    },
+    {
+      "id": "indigo-salt-fat-acid-heat",
+      "name": "Salt, Fat, Acid, Heat: Mastering the Elements of Good Cooking",
+      "variant": "Hardcover",
+      "description": "A hardcover cookbook about how good cooking actually works. Fits a housewarming or birthday for an adult who likes to cook.",
+      "price_cad": 54.0,
+      "retailer": "Indigo",
+      "sku": "9781476753836",
+      "product_url": "https://www.indigo.ca/products/salt-fat-acid-heat",
+      "occasions": [
+        "housewarming",
+        "birthday",
+        "christmas"
+      ],
+      "relationships": [
+        "partner",
+        "parent",
+        "friend"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "cooking",
+        "books"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_ea06debf-360c-4fc9-b4f1-bbe599976510.jpg?v=1764389476"
+    },
+    {
+      "id": "indigo-hungry-caterpillar",
+      "name": "The Very Hungry Caterpillar",
+      "variant": "Paperback (2003)",
+      "description": "A small picture book for a young child. Easy to pair with an Easter basket or a birthday for a kid who likes books.",
+      "price_cad": 10.99,
+      "retailer": "Indigo",
+      "sku": "9780399242076",
+      "product_url": "https://www.indigo.ca/products/the-very-hungry-caterpillar",
+      "occasions": [
+        "easter",
+        "birthday"
+      ],
+      "relationships": [
+        "kid"
+      ],
+      "age_bands": [
+        "child"
+      ],
+      "interests": [
+        "books"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_70be9ce6-be8d-48ef-ad83-0e1407d0a3fa.jpg?v=1775574625"
+    },
+    {
+      "id": "indigo-codenames",
+      "name": "Codenames (New Edition-EN)",
+      "variant": null,
+      "description": "A word game a group can play right away. A Christmas or birthday gift for a teen or adult who likes games.",
+      "price_cad": 34.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/codenames-new-edition-en",
+      "occasions": [
+        "christmas",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "coworker",
+        "partner"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "games"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_19982fa7-6a67-4ac2-a6e0-dddfce1b3c37.jpg?v=1774022473"
+    },
+    {
+      "id": "indigo-exploding-kittens",
+      "name": "Exploding Kittens Original Edition Board Game",
+      "variant": null,
+      "description": "A short, silly card game. A birthday gift for a teen or adult friend who likes games and does not want something serious.",
+      "price_cad": 25.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/exploding-kittens-original-edition-board-game",
+      "occasions": [
+        "birthday",
+        "christmas"
+      ],
+      "relationships": [
+        "friend",
+        "coworker"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "games"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_78e0e805-2216-434a-b5ef-c27e918574f9.jpg?v=1765585173"
+    },
+    {
+      "id": "indigo-ticket-to-ride",
+      "name": "Ticket to Ride - Refresh (EN)",
+      "variant": null,
+      "description": "A train-route board game for a table of people. A Christmas gift for a family, or a birthday gift for an adult who likes games.",
+      "price_cad": 65.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/ticket-to-ride-refresh-en",
+      "occasions": [
+        "christmas",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "parent",
+        "partner"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "games"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_a08ae9d8-0931-4f8a-8440-287d8a9a9ef6.jpg?v=1779752143"
+    },
+    {
+      "id": "indigo-lego-tulip",
+      "name": "LEGO Tulip Bouquet - 11501",
+      "variant": null,
+      "description": "A LEGO flower bouquet that stays out as decor. A Valentine's Day or Mother's Day gift for a partner or parent who likes making things.",
+      "price_cad": 80.0,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/lego®-tulip-bouquet-11501",
+      "occasions": [
+        "valentines",
+        "mothers_day",
+        "birthday"
+      ],
+      "relationships": [
+        "partner",
+        "parent"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "home",
+        "art"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_d8165295-1cb9-45e4-868f-5de5d1477500.jpg?v=1767817130"
+    },
+    {
+      "id": "indigo-hot-chocolate",
+      "name": "Milk Hot Chocolate Shavings, 200g",
+      "variant": null,
+      "description": "A tin of milk hot-chocolate shavings for a cold night. A small Christmas gift for someone who likes coffee-shop drinks at home.",
+      "price_cad": 16.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/milk-hot-chocolate-shavings-200g",
+      "occasions": [
+        "christmas"
+      ],
+      "relationships": [
+        "friend",
+        "coworker",
+        "partner",
+        "parent"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "coffee",
+        "cooking"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_09e1c7bd-740f-4e70-ba29-ffb4198c1c15.jpg?v=1765583874"
+    },
+    {
+      "id": "indigo-moleskine",
+      "name": "Moleskine Classic Notebook, Ruled/Lined, Hard Cover, Large",
+      "variant": null,
+      "description": "A plain hardcover notebook for notes or a new job. A graduation gift for a student, or a small gift for a coworker.",
+      "price_cad": 26.0,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/moleskine-classic-notebook-ruled-lined-hard-cover-large",
+      "occasions": [
+        "graduation",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "coworker"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "books"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_6c51bbf4-6306-43d0-834a-07957a50b7be.jpg?v=1765584432"
+    },
+    {
+      "id": "indigo-scarf",
+      "name": "Embroidered Floral Triangle Scarf, Ivory",
+      "variant": "Ivory",
+      "description": "A light ivory scarf with floral embroidery. A Mother's Day or Valentine's Day gift for a parent or partner.",
+      "price_cad": 40.0,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/embroidered-floral-triangle-scarf-ivory",
+      "occasions": [
+        "mothers_day",
+        "valentines",
+        "christmas"
+      ],
+      "relationships": [
+        "parent",
+        "partner"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "home"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_b7cee127-f1f0-42d9-8314-1014fddf9e26.png?v=1791358419"
+    },
+    {
+      "id": "indigo-peanuts-puzzle",
+      "name": "Peanuts - Skating 1000 Piece Jigsaw Puzzle",
+      "variant": null,
+      "description": "A 1000-piece winter puzzle. A Christmas gift for a teen or adult who likes a quiet project at home.",
+      "price_cad": 24.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/peanuts-skating-1000-piece-jigsaw-puzzle",
+      "occasions": [
+        "christmas",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "parent",
+        "partner"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "home",
+        "games"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_412f851e-8cc8-4b1a-90bd-180e6195d1ce.jpg?v=1789394654"
+    },
+    {
+      "id": "indigo-holiday-tea",
+      "name": "Holiday Tea 30 Count",
+      "variant": null,
+      "description": "A 30-count box of holiday tea. A Christmas or Mother's Day gift for a parent, friend, or coworker who drinks tea.",
+      "price_cad": 21.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/holiday-tea-30-count",
+      "occasions": [
+        "christmas",
+        "mothers_day"
+      ],
+      "relationships": [
+        "parent",
+        "friend",
+        "coworker"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "tea"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_c213f9cf-9c72-4e3c-a463-8f5d8e4ecbc7.png?v=1791909431"
+    },
+    {
+      "id": "indigo-shower-steamers",
+      "name": "Shower Steamers, Set of 6, Epilogue",
+      "variant": "Lavender & Mint",
+      "description": "Six lavender and mint shower steamers. A Mother's Day or housewarming gift for an adult who likes a simple skincare treat.",
+      "price_cad": 29.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/shower-steamers-set-of-6-epilogue",
+      "occasions": [
+        "mothers_day",
+        "housewarming",
+        "birthday"
+      ],
+      "relationships": [
+        "parent",
+        "partner",
+        "friend"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "skincare",
+        "home"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_63dd67fe-556a-4042-b591-20daaf0c0cdb.jpg?v=1789569258"
+    },
+    {
+      "id": "indigo-night-circus",
+      "name": "The Night Circus",
+      "variant": "Paperback",
+      "description": "A novel about a traveling night circus. A Valentine's Day or birthday book for a partner or friend who likes stories.",
+      "price_cad": 25.0,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/the-night-circus",
+      "occasions": [
+        "valentines",
+        "birthday"
+      ],
+      "relationships": [
+        "partner",
+        "friend"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "books"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_c576ceec-b766-49c3-bcc0-83a4135fca75.jpg?v=1764376389"
+    },
+    {
+      "id": "indigo-milk-and-honey",
+      "name": "Milk and Honey: 10th Anniversary Collector's Edition",
+      "variant": "Paperback",
+      "description": "A short book of poems and drawings. A Valentine's Day gift for a partner, or a birthday gift for a friend who likes poetry.",
+      "price_cad": 19.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/milk-and-honey-10th-anniversary-collectors-edition",
+      "occasions": [
+        "valentines",
+        "birthday"
+      ],
+      "relationships": [
+        "partner",
+        "friend"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "books",
+        "art"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_b4ff0f8c-a6f9-4f74-8c26-b19c76196409.jpg?v=1775574806"
+    },
+    {
+      "id": "indigo-ceramic-mug",
+      "name": "Ceramic Mug, Suriel Trading Co.",
+      "variant": null,
+      "description": "A ceramic mug for everyday coffee or tea. A birthday or housewarming gift for a coworker, friend, or partner.",
+      "price_cad": 24.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/ceramic-mug-suriel-trading-co",
+      "occasions": [
+        "birthday",
+        "housewarming",
+        "christmas"
+      ],
+      "relationships": [
+        "coworker",
+        "friend",
+        "partner"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "coffee",
+        "tea",
+        "home"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_1070876f-92c4-432b-bbe7-fe2462234079.jpg?v=1784165781"
+    },
+    {
+      "id": "indigo-one-line-journal",
+      "name": "One Line A Day Guided Journal, Canvas",
+      "variant": null,
+      "description": "A journal with one line for each day. A graduation or birthday gift for a teen or adult who likes to write things down.",
+      "price_cad": 24.95,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/one-line-a-day-guided-journal-canvas",
+      "occasions": [
+        "graduation",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "coworker",
+        "partner"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "books"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_f3bbaf2f-2b65-4919-974d-677c4791cd83.jpg?v=1765585038"
+    },
+    {
+      "id": "indigo-watercolor-set",
+      "name": "All-In-One Premium Watercolor Set of 50",
+      "variant": null,
+      "description": "A 50-piece watercolor set. A birthday gift for a teen or adult who likes to draw or paint.",
+      "price_cad": 39.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/all-in-one-premium-watercolor-set-of-50",
+      "occasions": [
+        "birthday",
+        "graduation",
+        "christmas"
+      ],
+      "relationships": [
+        "friend",
+        "kid"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "art"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_f2a5330d-fa4d-40c2-a417-c56c076baecb.jpg?v=1787324618"
+    },
+    {
+      "id": "indigo-boy-mole",
+      "name": "The Boy, the Mole, the Fox and the Horse Deluxe (Yellow) Edition",
+      "variant": "Hardcover",
+      "description": "An illustrated hardcover about kindness, meant to be left on a table. A Christmas or birthday gift for a friend or parent.",
+      "price_cad": 31.0,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/the-boy-the-mole-the-fox-and-the-horse-deluxe-yellow-edition",
+      "occasions": [
+        "christmas",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "parent",
+        "partner"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "books",
+        "art"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_daced896-0b07-4d46-b41e-0561684758d5.jpg?v=1764371618"
+    },
+    {
+      "id": "indigo-melissa-doug-puzzles",
+      "name": "Melissa & Doug Vehicles 4-in-1 Wooden Jigsaw Puzzles in a Storage Box (48 pcs)",
+      "variant": null,
+      "description": "Four wooden vehicle puzzles in one box, 48 pieces in total. A birthday or Easter gift for a child who likes puzzles.",
+      "price_cad": 19.99,
+      "retailer": "Indigo",
+      "sku": "",
+      "product_url": "https://www.indigo.ca/products/melissa-doug-vehicles-4-in-1-wooden-jigsaw-puzzles-in-a-storage-box-48-pcs-fsc-certified",
+      "occasions": [
+        "birthday",
+        "easter",
+        "christmas"
+      ],
+      "relationships": [
+        "kid"
+      ],
+      "age_bands": [
+        "child"
+      ],
+      "interests": [
+        "games"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_661c8920-7638-4b04-8892-54162571ee23.jpg?v=1786548749"
+    },
+    {
+      "id": "ikea-humlemott-throw",
+      "name": "HUMLEMOTT Throw",
+      "variant": "Off-white",
+      "description": "An off-white throw for a couch or bed. A housewarming or Christmas gift for someone setting up a home.",
+      "price_cad": 29.99,
+      "retailer": "IKEA",
+      "sku": "00549546",
+      "product_url": "https://www.ikea.com/ca/en/p/humlemott-throw-off-white-00549546/",
+      "occasions": [
+        "housewarming",
+        "christmas"
+      ],
+      "relationships": [
+        "friend",
+        "partner",
+        "parent"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "home"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://www.ikea.com/ca/en/images/products/humlemott-throw-off-white__1147029_pe883224_s5.jpg"
+    },
+    {
+      "id": "ikea-snosiska-candle",
+      "name": "SNÖSISKA Scented candle in glass with lid",
+      "variant": "Cinnamon and warm wood",
+      "description": "A lidded candle scented with cinnamon and warm wood. A small housewarming or Mother's Day gift for someone who likes a quiet home.",
+      "price_cad": 11.99,
+      "retailer": "IKEA",
+      "sku": "60636786",
+      "product_url": "https://www.ikea.com/ca/en/p/snoesiska-scented-candle-in-glass-with-lid-cinnamon-and-warm-wood-dark-gray-green-60636786/",
+      "occasions": [
+        "housewarming",
+        "mothers_day",
+        "christmas"
+      ],
+      "relationships": [
+        "parent",
+        "friend",
+        "partner"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "home"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://www.ikea.com/ca/en/images/products/snoesiska-scented-candle-in-glass-with-lid-cinnamon-and-warm-wood-dark-gray-green__1550466_pe1022400_s5.jpg"
+    },
+    {
+      "id": "ikea-lamplig-board",
+      "name": "LÄMPLIG Chopping board",
+      "variant": "Bamboo",
+      "description": "A bamboo chopping board for a new kitchen. A housewarming gift for an adult who likes to cook.",
+      "price_cad": 19.99,
+      "retailer": "IKEA",
+      "sku": "00309829",
+      "product_url": "https://www.ikea.com/ca/en/p/laemplig-chopping-board-bamboo-00309829/",
+      "occasions": [
+        "housewarming"
+      ],
+      "relationships": [
+        "friend",
+        "partner",
+        "parent"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "cooking",
+        "home"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://www.ikea.com/ca/en/images/products/laemplig-chopping-board-bamboo__0711757_pe728449_s5.jpg"
+    },
+    {
+      "id": "ikea-blahaj",
+      "name": "BLÅHAJ Soft toy",
+      "variant": "Shark",
+      "description": "A large soft shark. A birthday or Christmas gift for a child who likes stuffed animals.",
+      "price_cad": 39.99,
+      "retailer": "IKEA",
+      "sku": "90373590",
+      "product_url": "https://www.ikea.com/ca/en/p/blahaj-soft-toy-shark-90373590/",
+      "occasions": [
+        "birthday",
+        "christmas"
+      ],
+      "relationships": [
+        "kid"
+      ],
+      "age_bands": [
+        "child"
+      ],
+      "interests": [
+        "home"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://www.ikea.com/ca/en/images/products/blahaj-soft-toy-shark__0710175_pe727378_s5.jpg"
+    },
+    {
+      "id": "ikea-365-frying-pan",
+      "name": "IKEA 365+ Frying pan",
+      "variant": "Stainless steel, non-stick",
+      "description": "A stainless frying pan with a non-stick coating. A housewarming or Father's Day gift for an adult who cooks.",
+      "price_cad": 19.99,
+      "retailer": "IKEA",
+      "sku": "20580705",
+      "product_url": "https://www.ikea.com/ca/en/p/ikea-365-frying-pan-stainless-steel-non-stick-coating-20580705/",
+      "occasions": [
+        "housewarming",
+        "fathers_day"
+      ],
+      "relationships": [
+        "parent",
+        "partner",
+        "friend"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "cooking"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://www.ikea.com/ca/en/images/products/ikea-365-frying-pan-stainless-steel-non-stick-coating__1275978_pe930770_s5.jpg"
+    },
+    {
+      "id": "bestbuy-jbl-go-4",
+      "name": "JBL Go 4 Waterproof Bluetooth Wireless Speaker - Black",
+      "variant": "Black",
+      "description": "A small waterproof Bluetooth speaker. A birthday or Father's Day gift for a teen or adult who likes music.",
+      "price_cad": 39.99,
+      "price_regular_cad": 49.99,
+      "retailer": "Best Buy",
+      "sku": "17827540",
+      "product_url": "https://www.bestbuy.ca/en-ca/product/jbl-go-4-waterproof-bluetooth-wireless-speaker-black/17827540",
+      "occasions": [
+        "birthday",
+        "fathers_day",
+        "graduation"
+      ],
+      "relationships": [
+        "friend",
+        "parent",
+        "partner"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "music",
+        "tech"
+      ],
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/178/17827/17827540.jpg"
+    },
+    {
+      "id": "bestbuy-anker-zolo-10000",
+      "name": "Anker Zolo 10000 mAh 30W USB-C Power Bank - Black",
+      "variant": "Black",
+      "description": "A 10,000 mAh power bank with USB-C. A graduation gift for a student who is always out with a phone.",
+      "price_cad": 39.99,
+      "retailer": "Best Buy",
+      "sku": "19950073",
+      "product_url": "https://www.bestbuy.ca/en-ca/product/anker-zolo-10000-mah-30w-usb-c-power-bank-black/19950073",
+      "occasions": [
+        "graduation",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "coworker"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "tech"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/199/19950/19950073.jpg"
+    },
+    {
+      "id": "bestbuy-fitbit-inspire-3",
+      "name": "Google Fitbit Inspire 3 Fitness Tracker with Heart Rate Monitor & Sleep Tracking – Connected GPS – Midnight Zen",
+      "variant": "Midnight Zen",
+      "description": "A fitness tracker with heart-rate and sleep tracking. A birthday or Father's Day gift for an adult who likes to stay active.",
+      "price_cad": 129.99,
+      "retailer": "Best Buy",
+      "sku": "16435170",
+      "product_url": "https://www.bestbuy.ca/en-ca/product/google-fitbit-inspire-3-fitness-tracker-with-heart-rate-monitor-sleep-tracking-connected-gps-midnight-zen/16435170",
+      "occasions": [
+        "birthday",
+        "fathers_day",
+        "christmas"
+      ],
+      "relationships": [
+        "parent",
+        "partner",
+        "friend"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "fitness",
+        "tech"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/164/16435/16435170.jpg"
+    },
+    {
+      "id": "bestbuy-salton-kettle",
+      "name": "Salton Digital Electric Kettle - 1.7L - Stainless Steel",
+      "variant": "Stainless steel",
+      "description": "A 1.7 litre stainless electric kettle. A Father's Day or housewarming gift for an adult who makes tea or coffee at home.",
+      "price_cad": 39.99,
+      "price_regular_cad": 79.99,
+      "retailer": "Best Buy",
+      "sku": "19372531",
+      "product_url": "https://www.bestbuy.ca/en-ca/product/salton-digital-electric-kettle-1-7l-stainless-steel-only-at-best-buy/19372531",
+      "occasions": [
+        "fathers_day",
+        "housewarming"
+      ],
+      "relationships": [
+        "parent",
+        "partner",
+        "friend"
+      ],
+      "age_bands": [
+        "adult"
+      ],
+      "interests": [
+        "coffee",
+        "tea",
+        "cooking"
+      ],
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19372/19372531.jpg"
+    },
+    {
+      "id": "bestbuy-bugatti-backpack",
+      "name": "Bugatti Adrian 15.6\" Laptop Commuter Backpack - Charcoal",
+      "variant": "Charcoal",
+      "description": "A charcoal backpack that fits a 15.6 inch laptop. A graduation gift for a teen or adult starting school or a job.",
+      "price_cad": 99.99,
+      "retailer": "Best Buy",
+      "sku": "19182397",
+      "product_url": "https://www.bestbuy.ca/en-ca/product/bugatti-adrian-15-6-laptop-commuter-backpack-charcoal/19182397",
+      "occasions": [
+        "graduation",
+        "birthday"
+      ],
+      "relationships": [
+        "friend",
+        "kid"
+      ],
+      "age_bands": [
+        "teen",
+        "adult"
+      ],
+      "interests": [
+        "tech"
+      ],
+      "price_regular_cad": null,
+      "price_checked_on": "2026-12-05",
+      "currency": "CAD",
+      "price_includes_tax": false,
+      "ships_or_sells_in_canada": true,
+      "image_url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/191/19182/19182397.jpg"
+    }
+  ]
+}
